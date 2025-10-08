@@ -195,4 +195,9 @@ public class SecurityController implements ISecurityController {
     public void healthCheck(@NotNull Context ctx) {
         ctx.status(200).json("{\"msg\": \"API is up and running\"}");
     }
+
+    // Simple endpoint to check version
+    public void version(@NotNull Context ctx) {
+        ctx.status(200).json("{\"version\": \"Hotel API v2.0\"}");
+    }
 }
