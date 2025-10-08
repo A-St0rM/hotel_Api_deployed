@@ -16,6 +16,8 @@ import org.slf4j.LoggerFactory;
 
 public class ApplicationConfig {
 
+    //Update watchtower
+
     private static Routes routes = new Routes();
     private static ObjectMapper jsonMapper = new Utils().getObjectMapper();
     private static SecurityController securityController = SecurityController.getInstance();
